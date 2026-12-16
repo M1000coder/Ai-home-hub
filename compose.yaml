@@ -1,0 +1,14 @@
+services:
+  ai-home-hub:
+    build: .
+    # Localhost only by default. Do not change to 0.0.0.0 without AI_HOME_HUB_TOKEN + VPN/TLS.
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      AI_HOME_HUB_DATA: /app/data
+      # Pass only variables you intentionally use. Values come from your shell/secret manager.
+      HA_TOKEN: ${HA_TOKEN:-}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

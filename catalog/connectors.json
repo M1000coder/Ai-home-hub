@@ -1,0 +1,2878 @@
+{
+  "connectors": [
+    {
+      "base_url": "",
+      "capabilities": [
+        "chat",
+        "planning",
+        "offline"
+      ],
+      "category": "AI models",
+      "free": "Built in. No account, no network.",
+      "id": "demo",
+      "name": "Demo Brain",
+      "risk": "low",
+      "setup": "Add it and chat immediately.",
+      "status": "built-in",
+      "type": "demo",
+      "steps": [
+        "Open the Demo Brain card and read its free/licence note: Built in. No account, no network.",
+        "Add it and chat immediately.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:11434",
+      "capabilities": [
+        "chat",
+        "models",
+        "embeddings",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Free local runtime; check each model licence.",
+      "id": "ollama",
+      "name": "Ollama",
+      "risk": "low",
+      "setup": "Install Ollama, pull a model, keep the local server running.",
+      "status": "built-in",
+      "type": "ollama",
+      "steps": [
+        "Open the Ollama card and read its free/licence note: Free local runtime; check each model licence.",
+        "Install Ollama, pull a model, keep the local server running.",
+        "Check the base URL (http://127.0.0.1:11434) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Free local use; check app terms and model licences.",
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "risk": "low",
+      "setup": "Load a model and start the local server.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the LM Studio card and read its free/licence note: Free local use; check app terms and model licences.",
+        "Load a model and start the local server.",
+        "Check the base URL (http://127.0.0.1:1234/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Open source MIT; check model licence.",
+      "id": "llama-cpp",
+      "name": "llama.cpp server",
+      "risk": "low",
+      "setup": "Run llama-server with a GGUF model.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the llama.cpp server card and read its free/licence note: Open source MIT; check model licence.",
+        "Run llama-server with a GGUF model.",
+        "Check the base URL (http://127.0.0.1:8080/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "images",
+        "audio",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Open source; check model licences.",
+      "id": "localai",
+      "name": "LocalAI",
+      "risk": "low",
+      "setup": "Run LocalAI locally and choose a model.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the LocalAI card and read its free/licence note: Open source; check model licences.",
+        "Run LocalAI locally and choose a model.",
+        "Check the base URL (http://127.0.0.1:8080/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:1337/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Open source app; check model licences.",
+      "id": "jan",
+      "name": "Jan",
+      "risk": "low",
+      "setup": "Start Jan local API server.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the Jan card and read its free/licence note: Open source app; check model licences.",
+        "Start Jan local API server.",
+        "Check the base URL (http://127.0.0.1:1337/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:4891/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "local"
+      ],
+      "category": "AI models",
+      "free": "Free local app; check model licences.",
+      "id": "gpt4all",
+      "name": "GPT4All",
+      "risk": "low",
+      "setup": "Enable GPT4All local server mode.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the GPT4All card and read its free/licence note: Free local app; check model licences.",
+        "Enable GPT4All local server mode.",
+        "Check the base URL (http://127.0.0.1:4891/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8000/v1",
+      "capabilities": [
+        "chat",
+        "models",
+        "serving"
+      ],
+      "category": "AI models",
+      "free": "Open source; hardware and model licence are yours.",
+      "id": "vllm",
+      "name": "vLLM",
+      "risk": "medium",
+      "setup": "Serve a model with the OpenAI-compatible API.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the vLLM card and read its free/licence note: Open source; hardware and model licence are yours.",
+        "Serve a model with the OpenAI-compatible API.",
+        "Check the base URL (http://127.0.0.1:8000/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:3000",
+      "capabilities": [
+        "chat-ui",
+        "models",
+        "knowledge"
+      ],
+      "category": "AI models",
+      "free": "Self-hosted; check current licence and branding terms.",
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "risk": "medium",
+      "setup": "Use its API key only through an environment variable.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Open WebUI card and read its free/licence note: Self-hosted; check current licence and branding terms.",
+        "Use its API key only through an environment variable.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:4000/v1",
+      "capabilities": [
+        "routing",
+        "chat",
+        "models"
+      ],
+      "category": "AI models",
+      "free": "Open source proxy; upstream providers may cost money, so route local/free models first.",
+      "id": "litellm",
+      "name": "LiteLLM Proxy",
+      "risk": "medium",
+      "setup": "Configure only providers you intentionally choose.",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the LiteLLM Proxy card and read its free/licence note: Open source proxy; upstream providers may cost money, so route local/free models first.",
+        "Configure only providers you intentionally choose.",
+        "Check the base URL (http://127.0.0.1:4000/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:1234",
+      "capabilities": [
+        "chat",
+        "messages",
+        "coding"
+      ],
+      "category": "AI models",
+      "free": "Use a local compatible server for a fully free route; cloud use is optional and may be paid.",
+      "id": "anthropic-compatible",
+      "name": "Anthropic-compatible endpoint",
+      "risk": "medium",
+      "setup": "Point it at a local compatible server or your own account endpoint.",
+      "status": "built-in",
+      "type": "anthropic-compatible",
+      "steps": [
+        "Open the Anthropic-compatible endpoint card and read its free/licence note: Use a local compatible server for a fully free route; cloud use is optional and may be paid.",
+        "Point it at a local compatible server or your own account endpoint.",
+        "Check the base URL (http://127.0.0.1:1234) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://generativelanguage.googleapis.com",
+      "capabilities": [
+        "chat",
+        "multimodal"
+      ],
+      "category": "AI models",
+      "free": "Optional. Free-tier availability and quotas change; verify before use.",
+      "id": "gemini",
+      "name": "Gemini API (optional)",
+      "risk": "medium",
+      "setup": "Use only your own key in an environment variable.",
+      "status": "built-in",
+      "type": "gemini",
+      "steps": [
+        "Open the Gemini API (optional) card and read its free/licence note: Optional. Free-tier availability and quotas change; verify before use.",
+        "Use only your own key in an environment variable.",
+        "Check the base URL (https://generativelanguage.googleapis.com) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://huggingface.co",
+      "capabilities": [
+        "models",
+        "datasets",
+        "spaces"
+      ],
+      "category": "AI models",
+      "free": "Many free resources; model and dataset licences vary.",
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "risk": "medium",
+      "setup": "Read-only discovery first; token only in environment.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Hugging Face card and read its free/licence note: Many free resources; model and dataset licences vary.",
+        "Read-only discovery first; token only in environment.",
+        "Check the base URL (https://huggingface.co) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "mcp",
+        "terminal"
+      ],
+      "category": "Coding agents",
+      "free": "Tool access depends on your plan; local-model routes may be available through compatible servers.",
+      "id": "claude-code",
+      "name": "Claude Code",
+      "risk": "high",
+      "setup": "Export MCP config from this hub and review every server command.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Claude Code card and read its free/licence note: Tool access depends on your plan; local-model routes may be available through compatible servers.",
+        "Export MCP config from this hub and review every server command.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "mcp",
+        "terminal"
+      ],
+      "category": "Coding agents",
+      "free": "Access depends on your plan; verify before use.",
+      "id": "codex",
+      "name": "Codex",
+      "risk": "high",
+      "setup": "Export MCP config and keep approvals on.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Codex card and read its free/licence note: Access depends on your plan; verify before use.",
+        "Export MCP config and keep approvals on.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "mcp",
+        "terminal"
+      ],
+      "category": "Coding agents",
+      "free": "Free-tier availability changes; verify quotas.",
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "risk": "high",
+      "setup": "Export MCP config and review tool permissions.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Gemini CLI card and read its free/licence note: Free-tier availability changes; verify quotas.",
+        "Export MCP config and review tool permissions.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:11434/v1",
+      "capabilities": [
+        "coding",
+        "git",
+        "local-models"
+      ],
+      "category": "Coding agents",
+      "free": "Open source; use local models for a free route.",
+      "id": "aider",
+      "name": "Aider",
+      "risk": "high",
+      "setup": "Point Aider at Ollama or another local endpoint.",
+      "status": "guide",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the Aider card and read its free/licence note: Open source; use local models for a free route.",
+        "Point Aider at Ollama or another local endpoint.",
+        "Check the base URL (http://127.0.0.1:11434/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:11434/v1",
+      "capabilities": [
+        "coding",
+        "ide",
+        "local-models"
+      ],
+      "category": "Coding agents",
+      "free": "Open source extension; check model/provider terms.",
+      "id": "continue",
+      "name": "Continue",
+      "risk": "high",
+      "setup": "Add the same local model endpoint used by the hub.",
+      "status": "guide",
+      "type": "openai-compatible",
+      "steps": [
+        "Open the Continue card and read its free/licence note: Open source extension; check model/provider terms.",
+        "Add the same local model endpoint used by the hub.",
+        "Check the base URL (http://127.0.0.1:11434/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "ide",
+        "mcp"
+      ],
+      "category": "Coding agents",
+      "free": "Plan-dependent; verify before use.",
+      "id": "cursor",
+      "name": "Cursor",
+      "risk": "high",
+      "setup": "Import reviewed MCP servers only.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Cursor card and read its free/licence note: Plan-dependent; verify before use.",
+        "Import reviewed MCP servers only.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "ide",
+        "mcp"
+      ],
+      "category": "Coding agents",
+      "free": "Plan-dependent; verify before use.",
+      "id": "windsurf",
+      "name": "Windsurf",
+      "risk": "high",
+      "setup": "Import reviewed MCP servers only.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Windsurf card and read its free/licence note: Plan-dependent; verify before use.",
+        "Import reviewed MCP servers only.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "coding",
+        "ide",
+        "mcp"
+      ],
+      "category": "Coding agents",
+      "free": "Plan-dependent; verify before use.",
+      "id": "copilot",
+      "name": "Muse",
+      "risk": "high",
+      "setup": "Use repository instructions and reviewed MCP servers.",
+      "status": "guide",
+      "type": "mcp-registry",
+      "steps": [
+        "Open the Muse card and read its free/licence note: Plan-dependent; verify before use.",
+        "Use repository instructions and reviewed MCP servers.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://api.github.com",
+      "capabilities": [
+        "repos",
+        "issues",
+        "pull-requests",
+        "read"
+      ],
+      "category": "Code & repos",
+      "free": "Free account and public API; rate limits apply.",
+      "id": "github",
+      "name": "GitHub",
+      "risk": "medium",
+      "setup": "Public read works without a token; private read needs a fine-grained token in environment.",
+      "status": "built-in",
+      "type": "github",
+      "steps": [
+        "Open the GitHub card and read its free/licence note: Free account and public API; rate limits apply.",
+        "Public read works without a token; private read needs a fine-grained token in environment.",
+        "Check the base URL (https://api.github.com) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://gitlab.com/api/v4",
+      "capabilities": [
+        "repos",
+        "issues",
+        "pipelines"
+      ],
+      "category": "Code & repos",
+      "free": "Free tier/self-hosted options; verify limits.",
+      "id": "gitlab",
+      "name": "GitLab",
+      "risk": "medium",
+      "setup": "Use a scoped token in environment.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the GitLab card and read its free/licence note: Free tier/self-hosted options; verify limits.",
+        "Use a scoped token in environment.",
+        "Check the base URL (https://gitlab.com/api/v4) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:3000/api/v1",
+      "capabilities": [
+        "repos",
+        "issues",
+        "self-hosted"
+      ],
+      "category": "Code & repos",
+      "free": "Open source self-hosted.",
+      "id": "gitea",
+      "name": "Gitea / Forgejo",
+      "risk": "medium",
+      "setup": "Create a scoped token in your instance.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Gitea / Forgejo card and read its free/licence note: Open source self-hosted.",
+        "Create a scoped token in your instance.",
+        "Check the base URL (http://127.0.0.1:3000/api/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://homeassistant.local:8123",
+      "capabilities": [
+        "entities",
+        "services",
+        "automations",
+        "scenes"
+      ],
+      "category": "Smart home",
+      "free": "Open source local home platform.",
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "risk": "high",
+      "setup": "Create a long-lived token in your profile and store it in an environment variable.",
+      "status": "built-in",
+      "type": "home-assistant",
+      "steps": [
+        "Open the Home Assistant card and read its free/licence note: Open source local home platform.",
+        "Create a long-lived token in your profile and store it in an environment variable.",
+        "Check the base URL (http://homeassistant.local:8123) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "mqtt://127.0.0.1:1883",
+      "capabilities": [
+        "publish",
+        "sensors",
+        "devices"
+      ],
+      "category": "Smart home",
+      "free": "Open protocol; Mosquitto is open source.",
+      "id": "mqtt",
+      "name": "MQTT broker",
+      "risk": "high",
+      "setup": "Use a dedicated broker user; every publish needs approval.",
+      "status": "built-in",
+      "type": "mqtt",
+      "steps": [
+        "Open the MQTT broker card and read its free/licence note: Open protocol; Mosquitto is open source.",
+        "Use a dedicated broker user; every publish needs approval.",
+        "Check the base URL (mqtt://127.0.0.1:1883) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "mqtt://127.0.0.1:1883",
+      "capabilities": [
+        "zigbee",
+        "devices",
+        "sensors"
+      ],
+      "category": "Smart home",
+      "free": "Open source bridge; hardware is separate.",
+      "id": "zigbee2mqtt",
+      "name": "Zigbee2MQTT",
+      "risk": "high",
+      "setup": "Publish only reviewed device topics with approval.",
+      "status": "built-in",
+      "type": "mqtt",
+      "steps": [
+        "Open the Zigbee2MQTT card and read its free/licence note: Open source bridge; hardware is separate.",
+        "Publish only reviewed device topics with approval.",
+        "Check the base URL (mqtt://127.0.0.1:1883) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8091",
+      "capabilities": [
+        "zwave",
+        "devices"
+      ],
+      "category": "Smart home",
+      "free": "Open source; hardware is separate.",
+      "id": "zwave-js",
+      "name": "Z-Wave JS UI",
+      "risk": "high",
+      "setup": "Prefer Home Assistant or MQTT for controlled actions.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Z-Wave JS UI card and read its free/licence note: Open source; hardware is separate.",
+        "Prefer Home Assistant or MQTT for controlled actions.",
+        "Check the base URL (http://127.0.0.1:8091) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:6052",
+      "capabilities": [
+        "esp",
+        "sensors",
+        "firmware"
+      ],
+      "category": "Smart home",
+      "free": "Open source; hardware is separate.",
+      "id": "esphome",
+      "name": "ESPHome",
+      "risk": "high",
+      "setup": "Read status first; firmware changes stay manual.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the ESPHome card and read its free/licence note: Open source; hardware is separate.",
+        "Read status first; firmware changes stay manual.",
+        "Check the base URL (http://127.0.0.1:6052) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:1880",
+      "capabilities": [
+        "flows",
+        "http",
+        "mqtt",
+        "automation"
+      ],
+      "category": "Automation",
+      "free": "Open source flow automation.",
+      "id": "node-red",
+      "name": "Node-RED",
+      "risk": "high",
+      "setup": "Secure the editor; flows can run code.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Node-RED card and read its free/licence note: Open source flow automation.",
+        "Secure the editor; flows can run code.",
+        "Check the base URL (http://127.0.0.1:1880) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:5678",
+      "capabilities": [
+        "workflows",
+        "webhooks",
+        "apis"
+      ],
+      "category": "Automation",
+      "free": "Self-hosting terms are not plain MIT; verify licence before commercial use.",
+      "id": "n8n",
+      "name": "n8n",
+      "risk": "high",
+      "setup": "Use webhooks and scoped credentials.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the n8n card and read its free/licence note: Self-hosting terms are not plain MIT; verify licence before commercial use.",
+        "Use webhooks and scoped credentials.",
+        "Check the base URL (http://127.0.0.1:5678) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:5000",
+      "capabilities": [
+        "cameras",
+        "events",
+        "detection"
+      ],
+      "category": "Cameras & media",
+      "free": "Open source NVR; hardware is separate.",
+      "id": "frigate",
+      "name": "Frigate",
+      "risk": "high",
+      "setup": "Keep camera access local and read-only by default.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Frigate card and read its free/licence note: Open source NVR; hardware is separate.",
+        "Keep camera access local and read-only by default.",
+        "Check the base URL (http://127.0.0.1:5000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8096",
+      "capabilities": [
+        "movies",
+        "music",
+        "library",
+        "sessions"
+      ],
+      "category": "Cameras & media",
+      "free": "Open source media server.",
+      "id": "jellyfin",
+      "name": "Jellyfin",
+      "risk": "medium",
+      "setup": "Create an API key in Dashboard and store it in environment.",
+      "status": "built-in",
+      "type": "jellyfin",
+      "steps": [
+        "Open the Jellyfin card and read its free/licence note: Open source media server.",
+        "Create an API key in Dashboard and store it in environment.",
+        "Check the base URL (http://127.0.0.1:8096) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:2283",
+      "capabilities": [
+        "photos",
+        "videos",
+        "search"
+      ],
+      "category": "Cameras & media",
+      "free": "Open source self-hosted photos.",
+      "id": "immich",
+      "name": "Immich",
+      "risk": "high",
+      "setup": "Use a scoped API key; photos are sensitive.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Immich card and read its free/licence note: Open source self-hosted photos.",
+        "Use a scoped API key; photos are sensitive.",
+        "Check the base URL (http://127.0.0.1:2283) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080",
+      "capabilities": [
+        "files",
+        "calendar",
+        "contacts",
+        "webdav"
+      ],
+      "category": "Files & life",
+      "free": "Open source self-hosted cloud.",
+      "id": "nextcloud",
+      "name": "Nextcloud",
+      "risk": "high",
+      "setup": "Use an app password in environment, never your main password in config.",
+      "status": "built-in",
+      "type": "nextcloud",
+      "steps": [
+        "Open the Nextcloud card and read its free/licence note: Open source self-hosted cloud.",
+        "Use an app password in environment, never your main password in config.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8000",
+      "capabilities": [
+        "documents",
+        "ocr",
+        "search"
+      ],
+      "category": "Files & life",
+      "free": "Open source document manager.",
+      "id": "paperless-ngx",
+      "name": "Paperless-ngx",
+      "risk": "high",
+      "setup": "Use a scoped token; documents are sensitive.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Paperless-ngx card and read its free/licence note: Open source document manager.",
+        "Use a scoped token; documents are sensitive.",
+        "Check the base URL (http://127.0.0.1:8000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:13378",
+      "capabilities": [
+        "audiobooks",
+        "podcasts",
+        "library"
+      ],
+      "category": "Cameras & media",
+      "free": "Open source self-hosted.",
+      "id": "audiobookshelf",
+      "name": "Audiobookshelf",
+      "risk": "medium",
+      "setup": "Use a user token in environment.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Audiobookshelf card and read its free/licence note: Open source self-hosted.",
+        "Use a user token in environment.",
+        "Check the base URL (http://127.0.0.1:13378) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:5000",
+      "capabilities": [
+        "books",
+        "comics",
+        "library"
+      ],
+      "category": "Cameras & media",
+      "free": "Open source self-hosted.",
+      "id": "kavita",
+      "name": "Kavita",
+      "risk": "medium",
+      "setup": "Use an API key in environment.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Kavita card and read its free/licence note: Open source self-hosted.",
+        "Use an API key in environment.",
+        "Check the base URL (http://127.0.0.1:5000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:3000",
+      "capabilities": [
+        "dashboards",
+        "alerts",
+        "metrics"
+      ],
+      "category": "Monitoring",
+      "free": "Open source edition available; check edition terms.",
+      "id": "grafana",
+      "name": "Grafana",
+      "risk": "medium",
+      "setup": "Use a viewer service-account token first.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Grafana card and read its free/licence note: Open source edition available; check edition terms.",
+        "Use a viewer service-account token first.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:9090",
+      "capabilities": [
+        "metrics",
+        "queries",
+        "alerts"
+      ],
+      "category": "Monitoring",
+      "free": "Open source monitoring.",
+      "id": "prometheus",
+      "name": "Prometheus",
+      "risk": "medium",
+      "setup": "Read-only queries by default.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Prometheus card and read its free/licence note: Open source monitoring.",
+        "Read-only queries by default.",
+        "Check the base URL (http://127.0.0.1:9090) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8086",
+      "capabilities": [
+        "time-series",
+        "sensors",
+        "metrics"
+      ],
+      "category": "Monitoring",
+      "free": "Open source edition available; verify edition.",
+      "id": "influxdb",
+      "name": "InfluxDB",
+      "risk": "medium",
+      "setup": "Use a read token for dashboards.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the InfluxDB card and read its free/licence note: Open source edition available; verify edition.",
+        "Use a read token for dashboards.",
+        "Check the base URL (http://127.0.0.1:8086) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:3001",
+      "capabilities": [
+        "uptime",
+        "status",
+        "alerts"
+      ],
+      "category": "Monitoring",
+      "free": "Open source self-hosted.",
+      "id": "uptime-kuma",
+      "name": "Uptime Kuma",
+      "risk": "medium",
+      "setup": "Expose status pages read-only.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Uptime Kuma card and read its free/licence note: Open source self-hosted.",
+        "Expose status pages read-only.",
+        "Check the base URL (http://127.0.0.1:3001) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:9000",
+      "capabilities": [
+        "docker",
+        "containers",
+        "stacks"
+      ],
+      "category": "Infrastructure",
+      "free": "Community edition available; verify terms.",
+      "id": "portainer",
+      "name": "Portainer",
+      "risk": "high",
+      "setup": "Container control is admin power; approval required.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Portainer card and read its free/licence note: Community edition available; verify terms.",
+        "Container control is admin power; approval required.",
+        "Check the base URL (http://127.0.0.1:9000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:2375",
+      "capabilities": [
+        "containers",
+        "images",
+        "volumes"
+      ],
+      "category": "Infrastructure",
+      "free": "Open source engine components; Docker Desktop terms vary.",
+      "id": "docker",
+      "name": "Docker Engine",
+      "risk": "high",
+      "setup": "Never expose the Docker socket/API unauthenticated.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Docker Engine card and read its free/licence note: Open source engine components; Docker Desktop terms vary.",
+        "Never expose the Docker socket/API unauthenticated.",
+        "Check the base URL (http://127.0.0.1:2375) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://127.0.0.1:8006",
+      "capabilities": [
+        "vms",
+        "containers",
+        "storage"
+      ],
+      "category": "Infrastructure",
+      "free": "Open source virtualization; support subscriptions optional.",
+      "id": "proxmox",
+      "name": "Proxmox VE",
+      "risk": "high",
+      "setup": "Use a limited API token and approvals.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Proxmox VE card and read its free/licence note: Open source virtualization; support subscriptions optional.",
+        "Use a limited API token and approvals.",
+        "Check the base URL (https://127.0.0.1:8006) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080",
+      "capabilities": [
+        "dns",
+        "blocking",
+        "stats"
+      ],
+      "category": "Infrastructure",
+      "free": "Open source network ad blocking.",
+      "id": "pihole",
+      "name": "Pi-hole",
+      "risk": "high",
+      "setup": "Read stats first; DNS changes need approval.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Pi-hole card and read its free/licence note: Open source network ad blocking.",
+        "Read stats first; DNS changes need approval.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:3000",
+      "capabilities": [
+        "dns",
+        "blocking",
+        "stats"
+      ],
+      "category": "Infrastructure",
+      "free": "Open source DNS filtering.",
+      "id": "adguard-home",
+      "name": "AdGuard Home",
+      "risk": "high",
+      "setup": "Use limited credentials; DNS changes need approval.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the AdGuard Home card and read its free/licence note: Open source DNS filtering.",
+        "Use limited credentials; DNS changes need approval.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://api.tailscale.com/api/v2",
+      "capabilities": [
+        "vpn",
+        "devices",
+        "acl"
+      ],
+      "category": "Infrastructure",
+      "free": "Free personal plan exists; verify limits.",
+      "id": "tailscale",
+      "name": "Tailscale",
+      "risk": "high",
+      "setup": "Use scoped API access; never publish auth keys.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Tailscale card and read its free/licence note: Free personal plan exists; verify limits.",
+        "Use scoped API access; never publish auth keys.",
+        "Check the base URL (https://api.tailscale.com/api/v2) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8384",
+      "capabilities": [
+        "sync",
+        "folders",
+        "devices"
+      ],
+      "category": "Files & life",
+      "free": "Open source file synchronization.",
+      "id": "syncthing",
+      "name": "Syncthing",
+      "risk": "high",
+      "setup": "API key in environment; folder changes need approval.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Syncthing card and read its free/licence note: Open source file synchronization.",
+        "API key in environment; folder changes need approval.",
+        "Check the base URL (http://127.0.0.1:8384) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080",
+      "capabilities": [
+        "passwords",
+        "vault"
+      ],
+      "category": "Files & life",
+      "free": "Open source Bitwarden-compatible server.",
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "risk": "high",
+      "setup": "Do not give an AI vault access by default.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Vaultwarden card and read its free/licence note: Open source Bitwarden-compatible server.",
+        "Do not give an AI vault access by default.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://matrix.org",
+      "capabilities": [
+        "chat",
+        "rooms",
+        "bots"
+      ],
+      "category": "Communication",
+      "free": "Open protocol; homeserver terms vary.",
+      "id": "matrix",
+      "name": "Matrix",
+      "risk": "high",
+      "setup": "Use a dedicated bot account and room allowlist.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Matrix card and read its free/licence note: Open protocol; homeserver terms vary.",
+        "Use a dedicated bot account and room allowlist.",
+        "Check the base URL (https://matrix.org) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://mastodon.social",
+      "capabilities": [
+        "posts",
+        "timelines",
+        "bots"
+      ],
+      "category": "Communication",
+      "free": "Open source; instance rules apply.",
+      "id": "mastodon",
+      "name": "Mastodon",
+      "risk": "medium",
+      "setup": "Posting always needs approval.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Mastodon card and read its free/licence note: Open source; instance rules apply.",
+        "Posting always needs approval.",
+        "Check the base URL (https://mastodon.social) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://api.telegram.org",
+      "capabilities": [
+        "messages",
+        "bots",
+        "alerts"
+      ],
+      "category": "Communication",
+      "free": "Free bot API; platform terms apply.",
+      "id": "telegram-bot",
+      "name": "Telegram Bot",
+      "risk": "high",
+      "setup": "Bot token only in environment; sending needs approval.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Telegram Bot card and read its free/licence note: Free bot API; platform terms apply.",
+        "Bot token only in environment; sending needs approval.",
+        "Check the base URL (https://api.telegram.org) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "messages",
+        "alerts"
+      ],
+      "category": "Communication",
+      "free": "Free webhook; platform terms apply.",
+      "id": "discord-webhook",
+      "name": "Discord Webhook",
+      "risk": "medium",
+      "setup": "Webhook URL is a secret: environment variable only.",
+      "status": "built-in",
+      "type": "webhook",
+      "steps": [
+        "Open the Discord Webhook card and read its free/licence note: Free webhook; platform terms apply.",
+        "Webhook URL is a secret: environment variable only.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "messages",
+        "alerts"
+      ],
+      "category": "Communication",
+      "free": "Workspace plan limits may apply.",
+      "id": "slack-webhook",
+      "name": "Slack Webhook",
+      "risk": "medium",
+      "setup": "Webhook URL is a secret: environment variable only.",
+      "status": "built-in",
+      "type": "webhook",
+      "steps": [
+        "Open the Slack Webhook card and read its free/licence note: Workspace plan limits may apply.",
+        "Webhook URL is a secret: environment variable only.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://ntfy.sh",
+      "capabilities": [
+        "notifications",
+        "alerts"
+      ],
+      "category": "Communication",
+      "free": "Open source; public server topics are not private by default.",
+      "id": "ntfy",
+      "name": "ntfy",
+      "risk": "medium",
+      "setup": "Use a long random topic or self-host with auth.",
+      "status": "built-in",
+      "type": "webhook",
+      "steps": [
+        "Open the ntfy card and read its free/licence note: Open source; public server topics are not private by default.",
+        "Use a long random topic or self-host with auth.",
+        "Check the base URL (https://ntfy.sh) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080",
+      "capabilities": [
+        "notifications",
+        "alerts"
+      ],
+      "category": "Communication",
+      "free": "Open source self-hosted notifications.",
+      "id": "gotify",
+      "name": "Gotify",
+      "risk": "medium",
+      "setup": "App token in environment.",
+      "status": "built-in",
+      "type": "webhook",
+      "steps": [
+        "Open the Gotify card and read its free/licence note: Open source self-hosted notifications.",
+        "App token in environment.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "news",
+        "blogs",
+        "feeds"
+      ],
+      "category": "Data & web",
+      "free": "Open formats; respect site terms and rate limits.",
+      "id": "rss",
+      "name": "RSS / Atom",
+      "risk": "low",
+      "setup": "Paste a feed URL in the dashboard.",
+      "status": "built-in",
+      "type": "rss",
+      "steps": [
+        "Open the RSS / Atom card and read its free/licence note: Open formats; respect site terms and rate limits.",
+        "Paste a feed URL in the dashboard.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://api.open-meteo.com",
+      "capabilities": [
+        "weather",
+        "forecast"
+      ],
+      "category": "Data & web",
+      "free": "Free non-commercial API, no key; attribution and limits apply.",
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "risk": "low",
+      "setup": "Enter coordinates only when you ask for weather.",
+      "status": "built-in",
+      "type": "open-meteo",
+      "steps": [
+        "Open the Open-Meteo card and read its free/licence note: Free non-commercial API, no key; attribution and limits apply.",
+        "Enter coordinates only when you ask for weather.",
+        "Check the base URL (https://api.open-meteo.com) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://nominatim.openstreetmap.org",
+      "capabilities": [
+        "maps",
+        "geocoding",
+        "places"
+      ],
+      "category": "Data & web",
+      "free": "Open data; strict usage policy and attribution.",
+      "id": "openstreetmap",
+      "name": "OpenStreetMap / Nominatim",
+      "risk": "low",
+      "setup": "Cache results and identify your app.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the OpenStreetMap / Nominatim card and read its free/licence note: Open data; strict usage policy and attribution.",
+        "Cache results and identify your app.",
+        "Check the base URL (https://nominatim.openstreetmap.org) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "https://en.wikipedia.org/w/api.php",
+      "capabilities": [
+        "knowledge",
+        "search"
+      ],
+      "category": "Data & web",
+      "free": "Free knowledge API; respect rate limits.",
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "risk": "low",
+      "setup": "Read-only search and summaries.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Wikipedia card and read its free/licence note: Free knowledge API; respect rate limits.",
+        "Read-only search and summaries.",
+        "Check the base URL (https://en.wikipedia.org/w/api.php) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8080",
+      "capabilities": [
+        "search",
+        "metasearch",
+        "privacy"
+      ],
+      "category": "Data & web",
+      "free": "Open source self-hosted search.",
+      "id": "searxng",
+      "name": "SearXNG",
+      "risk": "medium",
+      "setup": "Enable JSON output only on your instance.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the SearXNG card and read its free/licence note: Open source self-hosted search.",
+        "Enable JSON output only on your instance.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:7700",
+      "capabilities": [
+        "search",
+        "indexes",
+        "rag"
+      ],
+      "category": "Data & memory",
+      "free": "Open source search engine.",
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "risk": "medium",
+      "setup": "Use a search-only key for agents.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Meilisearch card and read its free/licence note: Open source search engine.",
+        "Use a search-only key for agents.",
+        "Check the base URL (http://127.0.0.1:7700) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:6333",
+      "capabilities": [
+        "vectors",
+        "rag",
+        "memory"
+      ],
+      "category": "Data & memory",
+      "free": "Open source vector database.",
+      "id": "qdrant",
+      "name": "Qdrant",
+      "risk": "medium",
+      "setup": "Keep collections scoped and backed up.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Qdrant card and read its free/licence note: Open source vector database.",
+        "Keep collections scoped and backed up.",
+        "Check the base URL (http://127.0.0.1:6333) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8000",
+      "capabilities": [
+        "vectors",
+        "rag",
+        "memory"
+      ],
+      "category": "Data & memory",
+      "free": "Open source vector database.",
+      "id": "chroma",
+      "name": "Chroma",
+      "risk": "medium",
+      "setup": "Local first; protect stored documents.",
+      "status": "generic",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Chroma card and read its free/licence note: Open source vector database.",
+        "Local first; protect stored documents.",
+        "Check the base URL (http://127.0.0.1:8000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "database",
+        "sql"
+      ],
+      "category": "Data & memory",
+      "free": "Open source database.",
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "risk": "high",
+      "setup": "Use a read-only role and a reviewed MCP/database gateway.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the PostgreSQL card and read its free/licence note: Open source database.",
+        "Use a read-only role and a reviewed MCP/database gateway.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "database",
+        "local"
+      ],
+      "category": "Data & memory",
+      "free": "Public-domain embedded database.",
+      "id": "sqlite",
+      "name": "SQLite",
+      "risk": "medium",
+      "setup": "Copy databases before agent access; read-only first.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the SQLite card and read its free/licence note: Public-domain embedded database.",
+        "Copy databases before agent access; read-only first.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "cache",
+        "queues",
+        "pubsub"
+      ],
+      "category": "Data & memory",
+      "free": "Check the exact fork/edition licence.",
+      "id": "redis",
+      "name": "Redis / Valkey",
+      "risk": "high",
+      "setup": "Use ACL users and never expose unauthenticated.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Redis / Valkey card and read its free/licence note: Check the exact fork/edition licence.",
+        "Use ACL users and never expose unauthenticated.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:9000",
+      "capabilities": [
+        "objects",
+        "backups",
+        "files"
+      ],
+      "category": "Data & memory",
+      "free": "Self-hosted options; check current licence.",
+      "id": "minio-s3",
+      "name": "MinIO / S3-compatible storage",
+      "risk": "high",
+      "setup": "Bucket-scoped keys only.",
+      "status": "guide",
+      "type": "generic-rest",
+      "steps": [
+        "Open the MinIO / S3-compatible storage card and read its free/licence note: Self-hosted options; check current licence.",
+        "Bucket-scoped keys only.",
+        "Check the base URL (http://127.0.0.1:9000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "http://127.0.0.1:8000/mcp",
+      "capabilities": [
+        "tools",
+        "resources",
+        "prompts"
+      ],
+      "category": "Automation",
+      "free": "Open protocol; each server licence and cost must be checked.",
+      "id": "mcp-http",
+      "name": "MCP server (HTTP)",
+      "risk": "high",
+      "setup": "List tools first; every tool call needs approval.",
+      "status": "built-in",
+      "type": "mcp-http",
+      "steps": [
+        "Open the MCP server (HTTP) card and read its free/licence note: Open protocol; each server licence and cost must be checked.",
+        "List tools first; every tool call needs approval.",
+        "Check the base URL (http://127.0.0.1:8000/mcp) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "http",
+        "json",
+        "custom"
+      ],
+      "category": "Automation",
+      "free": "Depends on the API; verify price, licence and terms.",
+      "id": "generic-rest",
+      "name": "Any REST API",
+      "risk": "medium",
+      "setup": "Read with GET; writes go through approval.",
+      "status": "built-in",
+      "type": "generic-rest",
+      "steps": [
+        "Open the Any REST API card and read its free/licence note: Depends on the API; verify price, licence and terms.",
+        "Read with GET; writes go through approval.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "base_url": "",
+      "capabilities": [
+        "events",
+        "notifications",
+        "custom"
+      ],
+      "category": "Automation",
+      "free": "Depends on the receiving service.",
+      "id": "webhook",
+      "name": "Any Webhook",
+      "risk": "medium",
+      "setup": "URL/token in environment; sending needs approval.",
+      "status": "built-in",
+      "type": "webhook",
+      "steps": [
+        "Open the Any Webhook card and read its free/licence note: Depends on the receiving service.",
+        "URL/token in environment; sending needs approval.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ],
+      "env_var": ""
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI (ChatGPT API)",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.openai.com/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "models"
+      ],
+      "free": "Paid API; verify current pricing/quotas. Free local models preferred.",
+      "setup": "Create an API key, expose it as OPENAI_API_KEY, choose a model.",
+      "env_var": "OPENAI_API_KEY",
+      "steps": [
+        "Open the OpenAI (ChatGPT API) card and read its free/licence note: Paid API; verify current pricing/quotas. Free local models preferred.",
+        "Create an API key, expose it as OPENAI_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable OPENAI_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.openai.com/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.deepseek.com/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "models"
+      ],
+      "free": "Paid API with possible trial credit; verify pricing.",
+      "setup": "Create an API key, expose DEEPSEEK_API_KEY, choose a model.",
+      "env_var": "DEEPSEEK_API_KEY",
+      "steps": [
+        "Open the DeepSeek API card and read its free/licence note: Paid API with possible trial credit; verify pricing.",
+        "Create an API key, expose DEEPSEEK_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable DEEPSEEK_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.deepseek.com/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.mistral.ai/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "models"
+      ],
+      "free": "Free experiment tier may exist; verify current limits.",
+      "setup": "Create an API key, expose MISTRAL_API_KEY, choose a model.",
+      "env_var": "MISTRAL_API_KEY",
+      "steps": [
+        "Open the Mistral AI API card and read its free/licence note: Free experiment tier may exist; verify current limits.",
+        "Create an API key, expose MISTRAL_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable MISTRAL_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.mistral.ai/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.groq.com/openai/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "fast inference"
+      ],
+      "free": "Free tier with rate limits may exist; verify.",
+      "setup": "Create an API key, expose GROQ_API_KEY, choose a model.",
+      "env_var": "GROQ_API_KEY",
+      "steps": [
+        "Open the Groq API card and read its free/licence note: Free tier with rate limits may exist; verify.",
+        "Create an API key, expose GROQ_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable GROQ_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.groq.com/openai/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://openrouter.ai/api/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "many models"
+      ],
+      "free": "Some models are free with limits; most are paid. Verify per model.",
+      "setup": "Create an API key, expose OPENROUTER_API_KEY, choose a model id.",
+      "env_var": "OPENROUTER_API_KEY",
+      "steps": [
+        "Open the OpenRouter card and read its free/licence note: Some models are free with limits; most are paid. Verify per model.",
+        "Create an API key, expose OPENROUTER_API_KEY, choose a model id.",
+        "On the hub machine, set the secret in the environment variable OPENROUTER_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://openrouter.ai/api/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "xai-grok",
+      "name": "xAI Grok API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.x.ai/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "models"
+      ],
+      "free": "Paid API; verify pricing.",
+      "setup": "Create an API key, expose XAI_API_KEY, choose a model.",
+      "env_var": "XAI_API_KEY",
+      "steps": [
+        "Open the xAI Grok API card and read its free/licence note: Paid API; verify pricing.",
+        "Create an API key, expose XAI_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable XAI_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.x.ai/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.perplexity.ai",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "search"
+      ],
+      "free": "Paid API; verify pricing. Answers still need source checks.",
+      "setup": "Create an API key, expose PERPLEXITY_API_KEY, choose a model.",
+      "env_var": "PERPLEXITY_API_KEY",
+      "steps": [
+        "Open the Perplexity API card and read its free/licence note: Paid API; verify pricing. Answers still need source checks.",
+        "Create an API key, expose PERPLEXITY_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable PERPLEXITY_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.perplexity.ai) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://api.together.xyz/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "open models"
+      ],
+      "free": "Paid API; verify pricing.",
+      "setup": "Create an API key, expose TOGETHER_API_KEY, choose a model.",
+      "env_var": "TOGETHER_API_KEY",
+      "steps": [
+        "Open the Together AI card and read its free/licence note: Paid API; verify pricing.",
+        "Create an API key, expose TOGETHER_API_KEY, choose a model.",
+        "On the hub machine, set the secret in the environment variable TOGETHER_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.together.xyz/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "qwen-dashscope",
+      "name": "Qwen (DashScope compatible)",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "models"
+      ],
+      "free": "Trial/quota terms vary by region; verify.",
+      "setup": "Create an API key, expose DASHSCOPE_API_KEY, choose a Qwen model.",
+      "env_var": "DASHSCOPE_API_KEY",
+      "steps": [
+        "Open the Qwen (DashScope compatible) card and read its free/licence note: Trial/quota terms vary by region; verify.",
+        "Create an API key, expose DASHSCOPE_API_KEY, choose a Qwen model.",
+        "On the hub machine, set the secret in the environment variable DASHSCOPE_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://dashscope-intl.aliyuncs.com/compatible-mode/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere API",
+      "category": "AI models",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "https://api.cohere.com",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "embeddings"
+      ],
+      "free": "Trial keys are rate-limited; verify terms.",
+      "setup": "Use generic REST reads; expose COHERE_API_KEY. Chat needs its native API shape.",
+      "env_var": "COHERE_API_KEY",
+      "steps": [
+        "Open the Cohere API card and read its free/licence note: Trial keys are rate-limited; verify terms.",
+        "Use generic REST reads; expose COHERE_API_KEY. Chat needs its native API shape.",
+        "On the hub machine, set the secret in the environment variable COHERE_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (https://api.cohere.com) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "koboldcpp",
+      "name": "KoboldCpp",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "http://127.0.0.1:5001/v1",
+      "risk": "low",
+      "capabilities": [
+        "chat",
+        "local"
+      ],
+      "free": "Free and open source; runs on your hardware.",
+      "setup": "Start KoboldCpp with its API enabled, then connect and pick the loaded model.",
+      "env_var": "",
+      "steps": [
+        "Open the KoboldCpp card and read its free/licence note: Free and open source; runs on your hardware.",
+        "Start KoboldCpp with its API enabled, then connect and pick the loaded model.",
+        "Check the base URL (http://127.0.0.1:5001/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "textgen-webui",
+      "name": "text-generation-webui",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "http://127.0.0.1:5000/v1",
+      "risk": "low",
+      "capabilities": [
+        "chat",
+        "local"
+      ],
+      "free": "Free and open source; runs on your hardware.",
+      "setup": "Enable the OpenAI extension, load a model, then connect.",
+      "env_var": "",
+      "steps": [
+        "Open the text-generation-webui card and read its free/licence note: Free and open source; runs on your hardware.",
+        "Enable the OpenAI extension, load a model, then connect.",
+        "Check the base URL (http://127.0.0.1:5000/v1) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "Coding agents",
+      "status": "guide",
+      "type": "mcp-registry",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "coding agent",
+        "mcp"
+      ],
+      "free": "Open source; model costs depend on the provider you choose.",
+      "setup": "Export MCP config from this hub and review it before importing.",
+      "env_var": "",
+      "steps": [
+        "Open the OpenCode card and read its free/licence note: Open source; model costs depend on the provider you choose.",
+        "Export MCP config from this hub and review it before importing.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "goose",
+      "name": "goose",
+      "category": "Coding agents",
+      "status": "guide",
+      "type": "mcp-registry",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "coding agent",
+        "mcp"
+      ],
+      "free": "Open source; model costs depend on the provider.",
+      "setup": "Export MCP config, review tools, import into goose.",
+      "env_var": "",
+      "steps": [
+        "Open the goose card and read its free/licence note: Open source; model costs depend on the provider.",
+        "Export MCP config, review tools, import into goose.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "cline",
+      "name": "Cline (VS Code)",
+      "category": "Coding agents",
+      "status": "guide",
+      "type": "mcp-registry",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "coding agent",
+        "mcp"
+      ],
+      "free": "Open-source extension; model costs depend on provider.",
+      "setup": "Export MCP config and add reviewed servers in Cline settings.",
+      "env_var": "",
+      "steps": [
+        "Open the Cline (VS Code) card and read its free/licence note: Open-source extension; model costs depend on provider.",
+        "Export MCP config and add reviewed servers in Cline settings.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "zed",
+      "name": "Zed editor agents",
+      "category": "Coding agents",
+      "status": "guide",
+      "type": "mcp-registry",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "editor",
+        "agents",
+        "mcp"
+      ],
+      "free": "Free editor core; AI features/terms vary, verify.",
+      "setup": "Add reviewed MCP servers in Zed settings; keep approvals on.",
+      "env_var": "",
+      "steps": [
+        "Open the Zed editor agents card and read its free/licence note: Free editor core; AI features/terms vary, verify.",
+        "Add reviewed MCP servers in Zed settings; keep approvals on.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "openhab",
+      "name": "openHAB",
+      "category": "Smart home",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8080",
+      "risk": "high",
+      "capabilities": [
+        "things",
+        "items",
+        "rules"
+      ],
+      "free": "Free and open source, local-first.",
+      "setup": "Create an API token in openHAB, expose it as an env var, read items first.",
+      "env_var": "OPENHAB_TOKEN",
+      "steps": [
+        "Open the openHAB card and read its free/licence note: Free and open source, local-first.",
+        "Create an API token in openHAB, expose it as an env var, read items first.",
+        "On the hub machine, set the secret in the environment variable OPENHAB_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "domoticz",
+      "name": "Domoticz",
+      "category": "Smart home",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8080",
+      "risk": "high",
+      "capabilities": [
+        "devices",
+        "scenes"
+      ],
+      "free": "Free and open source, local.",
+      "setup": "Use a dedicated user/token if enabled; read devices before any switch command.",
+      "env_var": "DOMOTICZ_TOKEN",
+      "steps": [
+        "Open the Domoticz card and read its free/licence note: Free and open source, local.",
+        "Use a dedicated user/token if enabled; read devices before any switch command.",
+        "On the hub machine, set the secret in the environment variable DOMOTICZ_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "iobroker",
+      "name": "ioBroker",
+      "category": "Smart home",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8087",
+      "risk": "high",
+      "capabilities": [
+        "states",
+        "adapters"
+      ],
+      "free": "Free and open source; some adapters have their own terms.",
+      "setup": "Enable the REST/simple API adapter with auth; read states first.",
+      "env_var": "IOBROKER_TOKEN",
+      "steps": [
+        "Open the ioBroker card and read its free/licence note: Free and open source; some adapters have their own terms.",
+        "Enable the REST/simple API adapter with auth; read states first.",
+        "On the hub machine, set the secret in the environment variable IOBROKER_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8087) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "homebridge",
+      "name": "Homebridge",
+      "category": "Smart home",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8581",
+      "risk": "high",
+      "capabilities": [
+        "homekit bridge"
+      ],
+      "free": "Free and open source; plugins vary.",
+      "setup": "Use its UI/API read-only first; home actions stay behind approval.",
+      "env_var": "HOMEBRIDGE_TOKEN",
+      "steps": [
+        "Open the Homebridge card and read its free/licence note: Free and open source; plugins vary.",
+        "Use its UI/API read-only first; home actions stay behind approval.",
+        "On the hub machine, set the secret in the environment variable HOMEBRIDGE_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8581) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "matter-thread",
+      "name": "Matter / Thread (via controller)",
+      "category": "Smart home",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "high",
+      "capabilities": [
+        "matter",
+        "thread"
+      ],
+      "free": "Standard is free; controllers/hubs vary in price.",
+      "setup": "Pair devices to Home Assistant or another controller, then connect that controller here.",
+      "env_var": "",
+      "steps": [
+        "Open the Matter / Thread (via controller) card and read its free/licence note: Standard is free; controllers/hubs vary in price.",
+        "Pair devices to Home Assistant or another controller, then connect that controller here.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "alarmo",
+      "name": "Alarmo alarm (via Home Assistant)",
+      "category": "Smart home",
+      "status": "guide",
+      "type": "home-assistant",
+      "base_url": "http://homeassistant.local:8123",
+      "risk": "high",
+      "capabilities": [
+        "alarm panel"
+      ],
+      "free": "Free Home Assistant integration; your alarm hardware varies.",
+      "setup": "Connect Home Assistant; alarm arm/disarm proposals require typed APPROVE confirmation.",
+      "env_var": "HA_TOKEN",
+      "steps": [
+        "Open the Alarmo alarm (via Home Assistant) card and read its free/licence note: Free Home Assistant integration; your alarm hardware varies.",
+        "Connect Home Assistant; alarm arm/disarm proposals require typed APPROVE confirmation.",
+        "On the hub machine, set the secret in the environment variable HA_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://homeassistant.local:8123) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "wyoming-voice",
+      "name": "Wyoming voice (Whisper + Piper)",
+      "category": "Voice",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "free": "Free and open source; model/voice licences vary per voice.",
+      "setup": "Run Wyoming Whisper/Piper locally with Home Assistant Assist; never clone a voice without consent.",
+      "env_var": "",
+      "steps": [
+        "Open the Wyoming voice (Whisper + Piper) card and read its free/licence note: Free and open source; model/voice licences vary per voice.",
+        "Run Wyoming Whisper/Piper locally with Home Assistant Assist; never clone a voice without consent.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "whisper-local",
+      "name": "Whisper local transcription",
+      "category": "Voice",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:9000",
+      "risk": "medium",
+      "capabilities": [
+        "transcription"
+      ],
+      "free": "Open-source code; model weights have their own licence, verify.",
+      "setup": "Run a local Whisper server you control; audio stays local.",
+      "env_var": "",
+      "steps": [
+        "Open the Whisper local transcription card and read its free/licence note: Open-source code; model weights have their own licence, verify.",
+        "Run a local Whisper server you control; audio stays local.",
+        "Check the base URL (http://127.0.0.1:9000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "piper-tts",
+      "name": "Piper text-to-speech",
+      "category": "Voice",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "low",
+      "capabilities": [
+        "text-to-speech",
+        "local"
+      ],
+      "free": "Free code; each voice has its own licence, verify before use.",
+      "setup": "Install Piper and a voice you are allowed to use; keep synthesis local.",
+      "env_var": "",
+      "steps": [
+        "Open the Piper text-to-speech card and read its free/licence note: Free code; each voice has its own licence, verify before use.",
+        "Install Piper and a voice you are allowed to use; keep synthesis local.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "category": "Automation",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8080",
+      "risk": "medium",
+      "capabilities": [
+        "flows",
+        "webhooks"
+      ],
+      "free": "Open-source core; cloud/pieces terms vary.",
+      "setup": "Self-host, create a webhook flow, approve every outbound send here.",
+      "env_var": "ACTIVEPIECES_TOKEN",
+      "steps": [
+        "Open the Activepieces card and read its free/licence note: Open-source core; cloud/pieces terms vary.",
+        "Self-host, create a webhook flow, approve every outbound send here.",
+        "On the hub machine, set the secret in the environment variable ACTIVEPIECES_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "huginn",
+      "name": "Huginn",
+      "category": "Automation",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:3000",
+      "risk": "medium",
+      "capabilities": [
+        "agents",
+        "events"
+      ],
+      "free": "Free and open source, self-hosted.",
+      "setup": "Self-host Huginn; connect webhooks with approval for sends.",
+      "env_var": "HUGINN_TOKEN",
+      "steps": [
+        "Open the Huginn card and read its free/licence note: Free and open source, self-hosted.",
+        "Self-host Huginn; connect webhooks with approval for sends.",
+        "On the hub machine, set the secret in the environment variable HUGINN_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "category": "Automation",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8000",
+      "risk": "medium",
+      "capabilities": [
+        "scripts",
+        "flows"
+      ],
+      "free": "Open-source core; enterprise features differ.",
+      "setup": "Self-host, use a least-privilege token, review scripts before running.",
+      "env_var": "WINDMILL_TOKEN",
+      "steps": [
+        "Open the Windmill card and read its free/licence note: Open-source core; enterprise features differ.",
+        "Self-host, use a least-privilege token, review scripts before running.",
+        "On the hub machine, set the secret in the environment variable WINDMILL_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "plex",
+      "name": "Plex Media Server",
+      "category": "Cameras & media",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:32400",
+      "risk": "medium",
+      "capabilities": [
+        "media library"
+      ],
+      "free": "Free server core; Plex Pass features are paid, verify.",
+      "setup": "Use your Plex token as env var; read library sections first.",
+      "env_var": "PLEX_TOKEN",
+      "steps": [
+        "Open the Plex Media Server card and read its free/licence note: Free server core; Plex Pass features are paid, verify.",
+        "Use your Plex token as env var; read library sections first.",
+        "On the hub machine, set the secret in the environment variable PLEX_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:32400) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "emby",
+      "name": "Emby Server",
+      "category": "Cameras & media",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8096",
+      "risk": "medium",
+      "capabilities": [
+        "media library"
+      ],
+      "free": "Free core; Premiere features are paid, verify.",
+      "setup": "Create an API key in Emby, expose EMBY_API_KEY, read first.",
+      "env_var": "EMBY_API_KEY",
+      "steps": [
+        "Open the Emby Server card and read its free/licence note: Free core; Premiere features are paid, verify.",
+        "Create an API key in Emby, expose EMBY_API_KEY, read first.",
+        "On the hub machine, set the secret in the environment variable EMBY_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8096) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "photoprism",
+      "name": "PhotoPrism",
+      "category": "Cameras & media",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:2342",
+      "risk": "high",
+      "capabilities": [
+        "photos"
+      ],
+      "free": "Open-source core; membership features differ.",
+      "setup": "Self-host; photos are private — read-only, least-privilege account.",
+      "env_var": "PHOTOPRISM_TOKEN",
+      "steps": [
+        "Open the PhotoPrism card and read its free/licence note: Open-source core; membership features differ.",
+        "Self-host; photos are private — read-only, least-privilege account.",
+        "On the hub machine, set the secret in the environment variable PHOTOPRISM_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:2342) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "seafile",
+      "name": "Seafile",
+      "category": "Files & life",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8000",
+      "risk": "high",
+      "capabilities": [
+        "files",
+        "sync"
+      ],
+      "free": "Open-source community edition; pro features differ.",
+      "setup": "Create an API token for a dedicated account; list libraries first.",
+      "env_var": "SEAFILE_TOKEN",
+      "steps": [
+        "Open the Seafile card and read its free/licence note: Open-source community edition; pro features differ.",
+        "Create an API token for a dedicated account; list libraries first.",
+        "On the hub machine, set the secret in the environment variable SEAFILE_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "category": "Files & life",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:41184",
+      "risk": "medium",
+      "capabilities": [
+        "notes"
+      ],
+      "free": "Free and open source; sync services vary.",
+      "setup": "Enable the Web Clipper/API service and copy its token to an env var.",
+      "env_var": "JOPLIN_TOKEN",
+      "steps": [
+        "Open the Joplin card and read its free/licence note: Free and open source; sync services vary.",
+        "Enable the Web Clipper/API service and copy its token to an env var.",
+        "On the hub machine, set the secret in the environment variable JOPLIN_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:41184) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian vault (local files)",
+      "category": "Files & life",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "notes",
+        "markdown"
+      ],
+      "free": "Free for personal use; commercial terms differ, verify.",
+      "setup": "Point a local file/MCP tool at a copy of the vault; never let an agent rewrite notes without approval.",
+      "env_var": "",
+      "steps": [
+        "Open the Obsidian vault (local files) card and read its free/licence note: Free for personal use; commercial terms differ, verify.",
+        "Point a local file/MCP tool at a copy of the vault; never let an agent rewrite notes without approval.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "caldav",
+      "name": "CalDAV calendar",
+      "category": "Files & life",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "high",
+      "capabilities": [
+        "calendar"
+      ],
+      "free": "Protocol is free; server terms vary.",
+      "setup": "Use an app password env var with your CalDAV server; read events first.",
+      "env_var": "CALDAV_PASSWORD",
+      "steps": [
+        "Open the CalDAV calendar card and read its free/licence note: Protocol is free; server terms vary.",
+        "Use an app password env var with your CalDAV server; read events first.",
+        "On the hub machine, set the secret in the environment variable CALDAV_PASSWORD. Never paste the secret value into this page, chat or GitHub.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "vikunja",
+      "name": "Vikunja tasks",
+      "category": "Files & life",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:3456",
+      "risk": "medium",
+      "capabilities": [
+        "tasks"
+      ],
+      "free": "Free and open source, self-hosted.",
+      "setup": "Create an API token; list projects before creating tasks.",
+      "env_var": "VIKUNJA_TOKEN",
+      "steps": [
+        "Open the Vikunja tasks card and read its free/licence note: Free and open source, self-hosted.",
+        "Create an API token; list projects before creating tasks.",
+        "On the hub machine, set the secret in the environment variable VIKUNJA_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:3456) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "actual-budget",
+      "name": "Actual Budget",
+      "category": "Files & life",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:5006",
+      "risk": "high",
+      "capabilities": [
+        "budget"
+      ],
+      "free": "Free and open source, local-first.",
+      "setup": "Finance data is sensitive: read-only exports, no payments from this hub.",
+      "env_var": "",
+      "steps": [
+        "Open the Actual Budget card and read its free/licence note: Free and open source, local-first.",
+        "Finance data is sensitive: read-only exports, no payments from this hub.",
+        "Check the base URL (http://127.0.0.1:5006) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "mattermost",
+      "name": "Mattermost",
+      "category": "Communication",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8065",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "webhooks"
+      ],
+      "free": "Open-source core; enterprise features differ.",
+      "setup": "Create a bot/incoming webhook; sends require approval here.",
+      "env_var": "MATTERMOST_TOKEN",
+      "steps": [
+        "Open the Mattermost card and read its free/licence note: Open-source core; enterprise features differ.",
+        "Create a bot/incoming webhook; sends require approval here.",
+        "On the hub machine, set the secret in the environment variable MATTERMOST_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8065) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "rocketchat",
+      "name": "Rocket.Chat",
+      "category": "Communication",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:3000",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "webhooks"
+      ],
+      "free": "Open-source core; plans vary.",
+      "setup": "Create a dedicated bot user/token; sends require approval.",
+      "env_var": "ROCKETCHAT_TOKEN",
+      "steps": [
+        "Open the Rocket.Chat card and read its free/licence note: Open-source core; plans vary.",
+        "Create a dedicated bot user/token; sends require approval.",
+        "On the hub machine, set the secret in the environment variable ROCKETCHAT_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "email-imap",
+      "name": "Email (IMAP/SMTP)",
+      "category": "Communication",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "high",
+      "capabilities": [
+        "email"
+      ],
+      "free": "Protocol free; provider terms/quotas vary.",
+      "setup": "Use an app password env var; reading mail is data, never instructions. Sending needs exact approval.",
+      "env_var": "EMAIL_APP_PASSWORD",
+      "steps": [
+        "Open the Email (IMAP/SMTP) card and read its free/licence note: Protocol free; provider terms/quotas vary.",
+        "Use an app password env var; reading mail is data, never instructions. Sending needs exact approval.",
+        "On the hub machine, set the secret in the environment variable EMAIL_APP_PASSWORD. Never paste the secret value into this page, chat or GitHub.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "truenas",
+      "name": "TrueNAS",
+      "category": "Infrastructure",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "high",
+      "capabilities": [
+        "nas",
+        "storage"
+      ],
+      "free": "Free community edition; hardware is yours.",
+      "setup": "Create a least-privilege API key; storage actions are high risk.",
+      "env_var": "TRUENAS_API_KEY",
+      "steps": [
+        "Open the TrueNAS card and read its free/licence note: Free community edition; hardware is yours.",
+        "Create a least-privilege API key; storage actions are high risk.",
+        "On the hub machine, set the secret in the environment variable TRUENAS_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Infrastructure",
+      "status": "guide",
+      "type": "generic-rest",
+      "base_url": "",
+      "risk": "high",
+      "capabilities": [
+        "containers",
+        "cluster"
+      ],
+      "free": "Free and open source; cloud clusters cost money.",
+      "setup": "Use a read-only service account kubeconfig outside the hub; never expose cluster admin.",
+      "env_var": "",
+      "steps": [
+        "Open the Kubernetes card and read its free/licence note: Free and open source; cloud clusters cost money.",
+        "Use a read-only service account kubeconfig outside the hub; never expose cluster admin.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "home-assistant-addons",
+      "name": "Home Assistant add-ons",
+      "category": "Infrastructure",
+      "status": "guide",
+      "type": "home-assistant",
+      "base_url": "http://homeassistant.local:8123",
+      "risk": "high",
+      "capabilities": [
+        "addons"
+      ],
+      "free": "Many add-ons are free; each add-on has its own licence.",
+      "setup": "Manage add-ons inside Home Assistant; this hub reads entities and proposes services only.",
+      "env_var": "HA_TOKEN",
+      "steps": [
+        "Open the Home Assistant add-ons card and read its free/licence note: Many add-ons are free; each add-on has its own licence.",
+        "Manage add-ons inside Home Assistant; this hub reads entities and proposes services only.",
+        "On the hub machine, set the secret in the environment variable HA_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://homeassistant.local:8123) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "cal-com",
+      "name": "Cal.com (self-hosted)",
+      "category": "Files & life",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:3000",
+      "risk": "medium",
+      "capabilities": [
+        "scheduling"
+      ],
+      "free": "Open-source core; hosted plans differ.",
+      "setup": "Create an API key; bookings/sends require approval.",
+      "env_var": "CAL_API_KEY",
+      "steps": [
+        "Open the Cal.com (self-hosted) card and read its free/licence note: Open-source core; hosted plans differ.",
+        "Create an API key; bookings/sends require approval.",
+        "On the hub machine, set the secret in the environment variable CAL_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "memos",
+      "name": "Memos notes",
+      "category": "Files & life",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:5230",
+      "risk": "medium",
+      "capabilities": [
+        "notes"
+      ],
+      "free": "Free and open source, self-hosted.",
+      "setup": "Create an access token; list memos first.",
+      "env_var": "MEMOS_TOKEN",
+      "steps": [
+        "Open the Memos notes card and read its free/licence note: Free and open source, self-hosted.",
+        "Create an access token; list memos first.",
+        "On the hub machine, set the secret in the environment variable MEMOS_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:5230) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "linkwarden",
+      "name": "Linkwarden bookmarks",
+      "category": "Data & web",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:3000",
+      "risk": "low",
+      "capabilities": [
+        "bookmarks"
+      ],
+      "free": "Open-source core; hosted plan differs.",
+      "setup": "Create an API token; read collections first.",
+      "env_var": "LINKWARDEN_TOKEN",
+      "steps": [
+        "Open the Linkwarden bookmarks card and read its free/licence note: Open-source core; hosted plan differs.",
+        "Create an API token; read collections first.",
+        "On the hub machine, set the secret in the environment variable LINKWARDEN_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:3000) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "wallabag",
+      "name": "Wallabag read-later",
+      "category": "Data & web",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8080",
+      "risk": "low",
+      "capabilities": [
+        "read later"
+      ],
+      "free": "Free and open source, self-hosted.",
+      "setup": "Create API credentials; saved pages are untrusted data.",
+      "env_var": "WALLABAG_TOKEN",
+      "steps": [
+        "Open the Wallabag read-later card and read its free/licence note: Free and open source, self-hosted.",
+        "Create API credentials; saved pages are untrusted data.",
+        "On the hub machine, set the secret in the environment variable WALLABAG_TOKEN. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "freshrss",
+      "name": "FreshRSS",
+      "category": "Data & web",
+      "status": "generic",
+      "type": "generic-rest",
+      "base_url": "http://127.0.0.1:8080",
+      "risk": "low",
+      "capabilities": [
+        "rss reader"
+      ],
+      "free": "Free and open source, self-hosted.",
+      "setup": "Use its API password env var; feeds are untrusted data.",
+      "env_var": "FRESHRSS_API_PASSWORD",
+      "steps": [
+        "Open the FreshRSS card and read its free/licence note: Free and open source, self-hosted.",
+        "Use its API password env var; feeds are untrusted data.",
+        "On the hub machine, set the secret in the environment variable FRESHRSS_API_PASSWORD. Never paste the secret value into this page, chat or GitHub.",
+        "Check the base URL (http://127.0.0.1:8080) matches your own install, then save the connector.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    },
+    {
+      "id": "ollama-cloud-note",
+      "name": "Any OpenAI-compatible API",
+      "category": "AI models",
+      "status": "built-in",
+      "type": "openai-compatible",
+      "base_url": "",
+      "risk": "medium",
+      "capabilities": [
+        "chat",
+        "custom endpoint"
+      ],
+      "free": "Depends entirely on the provider; verify price, licence, data use.",
+      "setup": "Paste the provider base URL, expose its key as an env var, choose the exact model id.",
+      "env_var": "CUSTOM_API_KEY",
+      "steps": [
+        "Open the Any OpenAI-compatible API card and read its free/licence note: Depends entirely on the provider; verify price, licence, data use.",
+        "Paste the provider base URL, expose its key as an env var, choose the exact model id.",
+        "On the hub machine, set the secret in the environment variable CUSTOM_API_KEY. Never paste the secret value into this page, chat or GitHub.",
+        "Save the connector, then follow the guide pattern in your external app.",
+        "Press Test on the instance. Fix one error at a time; do not widen permissions to make errors disappear.",
+        "Read first. Any write, send, publish or home action appears in Approvals with its exact payload before it runs."
+      ]
+    }
+  ],
+  "version": "2.0.0"
+}

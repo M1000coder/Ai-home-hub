@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Home Hub — One hub. Every AI. Your whole home.</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="orb orb-a"></div><div class="orb orb-b"></div>
+  <header class="topbar">
+    <div class="brand"><span class="logo">⌂</span><div><strong>AI Home Hub</strong><small>One hub. Every AI. Your whole home.</small></div></div>
+    <div class="top-actions">
+      <span id="health" class="pill">checking…</span>
+      <button id="paletteBtn" class="ghost" aria-keyshortcuts="Control+K">⌘K Commands</button>
+      <button id="themeBtn" class="ghost">Light theme</button>
+      <button id="tokenBtn" class="ghost">Hub token</button>
+      <a class="button" href="#connect">Connect something</a>
+    </div>
+  </header>
+
+  <nav class="rail" aria-label="Sections">
+    <a href="#wizard">Start</a><a href="#chat">Ask AI</a><a href="#connect">Connect</a><a href="#home">Home</a><a href="#approvalsPanel">Approvals</a><a href="#code">Code</a><a href="#mcp">MCP</a>
+  </nav>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">LOCAL-FIRST • FREE CORE • CONSENT BEFORE ACTION</p>
+        <h1>Connect your models, repos and home in one calm place.</h1>
+        <p class="lead">Start with the offline Demo Brain. Add Ollama, LM Studio, llama.cpp, GitHub, Home Assistant, MQTT, media, files, automation and MCP servers when you are ready. Reads are easy. Writes wait for your exact approval.</p>
+        <div class="hero-actions">
+          <button id="quickDemo">Try Demo Brain</button>
+          <button id="quickOllama" class="secondary">Connect Ollama</button>
+          <button id="quickHome" class="secondary">Connect Home Assistant</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="pulse"></div>
+        <h2>Safety gate</h2>
+        <ul>
+          <li>Secrets stay in environment variables</li>
+          <li>Home actions show the exact payload first</li>
+          <li>Locks, alarms and covers need typed confirmation</li>
+          <li>Every proposal and execution is audited locally</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Hub statistics">
+      <article><strong id="statCatalog">—</strong><span>connector templates</span></article>
+      <article><strong id="statInstances">—</strong><span>connected instances</span></article>
+      <article><strong id="statApprovals">—</strong><span>pending approvals</span></article>
+      <article><strong id="statRisk">Local</strong><span>default network posture</span></article>
+    </section>
+
+    <section id="wizard" class="panel wizard" aria-labelledby="wizardTitle">
+      <div class="section-head"><div><p class="eyebrow">STEP BY STEP • BEGINNER PROOF</p><h2 id="wizardTitle">Your guided setup</h2></div>
+      <span class="pill" id="wizardProgress">0 / 6 done</span></div>
+      <p class="hint">Do one step, tick it, move on. Nothing here asks for a secret value — secrets live in environment variables on the hub machine.</p>
+      <div class="progress" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="wizardBar"><span></span></div>
+      <ol class="steps" id="wizardSteps">
+        <li><label class="check"><input type="checkbox" data-step="demo"> <span><strong>1. Try Demo Brain</strong> — offline, no account. <button class="secondary" data-goto="quickDemo">Do it</button></span></label></li>
+        <li><label class="check"><input type="checkbox" data-step="model"> <span><strong>2. Connect one AI</strong> — Ollama/LM Studio locally, or any OpenAI-compatible API. <a href="#connect">Open catalog</a></span></label></li>
+        <li><label class="check"><input type="checkbox" data-step="test"> <span><strong>3. Press Test</strong> on the instance. Fix one error at a time; never widen permissions to silence errors.</span></label></li>
+        <li><label class="check"><input type="checkbox" data-step="home"> <span><strong>4. Connect Home Assistant</strong> — token in <code>HA_TOKEN</code>, read entities and the safety summary first. <a href="#home">Go to Home</a></span></label></li>
+        <li><label class="check"><input type="checkbox" data-step="approve"> <span><strong>5. Propose one harmless action</strong> — review the exact payload in Approvals before approving. <a href="#approvalsPanel">Approvals</a></span></label></li>
+        <li><label class="check"><input type="checkbox" data-step="agents"> <span><strong>6. Add coding agents / MCP</strong> — export the MCP config, review every tool, import into Claude Code, Codex, Cursor… <a href="#mcp">MCP</a></span></label></li>
+      </ol>
+      <div class="row"><button id="wizardReset" class="ghost">Reset checklist</button><span class="hint">Checklist is stored only in this browser.</span></div>
+    </section>
+
+    <section id="chat" class="panel split">
+      <div>
+        <div class="section-head"><div><p class="eyebrow">ASK</p><h2>Talk to a model</h2></div><span class="pill">read-only by default</span></div>
+        <label>Model connector<select id="chatInstance"></select></label>
+        <label>Model name <span class="hint">(blank = connector default)</span><input id="chatModel" placeholder="llama3.2, qwen, your-model…"></label>
+        <label>Message<textarea id="chatText" rows="5" placeholder="Plan a calm evening routine. Read first, propose actions, never execute without approval."></textarea></label>
+        <div class="row"><button id="sendChat">Ask</button><button id="compareChat" class="secondary">Compare connected models</button></div>
+        <pre id="chatOut" class="output">Answers appear here.</pre>
+      </div>
+      <div>
+        <div class="section-head"><div><p class="eyebrow">CONNECTED</p><h2>Your instances</h2></div><button id="refresh" class="ghost">Refresh</button></div>
+        <div id="instances" class="stack"></div>
+      </div>
+    </section>
+
+    <section id="connect" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">CONNECT</p><h2>Connector catalog</h2></div>
+        <div class="filters">
+          <input id="search" type="search" placeholder="Search AI, GitHub, MQTT, media…">
+          <select id="category"><option value="">All categories</option></select>
+          <select id="status"><option value="">All statuses</option><option>built-in</option><option>generic</option><option>guide</option></select>
+        </div>
+      </div>
+      <p class="hint">Built-in = implemented here. Generic = safe REST/webhook adapter. Guide = configuration pattern for an external app; review its licence, price and permissions before installing anything.</p>
+      <div id="catalog" class="grid"></div>
+    </section>
+
+    <section id="home" class="panel split">
+      <div>
+        <p class="eyebrow">HOME</p><h2>Home Assistant entities</h2>
+        <label>Home connector<select id="homeInstance"></select></label>
+        <div class="row"><button id="loadHome">Read entities</button><button id="loadSummary" class="secondary">Safety summary: alarms, locks, batteries</button></div>
+        <div id="homeSummary" class="stack" aria-live="polite"></div>
+        <div id="homeOut" class="stack"></div>
+        <h3>Propose a home action</h3>
+        <div class="form-grid">
+          <label>Domain<input id="haDomain" value="light"></label>
+          <label>Service<input id="haService" value="turn_on"></label>
+          <label>Entity ID<input id="haEntity" placeholder="light.living_room"></label>
+        </div>
+        <button id="proposeHome" class="secondary">Propose exact action</button>
+        <p class="hint">Nothing runs yet. The proposal appears in Approvals with its payload and hash.</p>
+      </div>
+      <div id="approvalsPanel">
+        <p class="eyebrow">CONSENT</p><h2>Approvals</h2>
+        <div id="approvals" class="stack"></div>
+        <h3>Recent audit</h3>
+        <div id="audit" class="stack small"></div>
+      </div>
+    </section>
+
+    <section id="code" class="panel split">
+      <div>
+        <p class="eyebrow">CODE</p><h2>GitHub repositories</h2>
+        <label>GitHub connector<select id="githubInstance"></select></label>
+        <label>Owner for public repos<input id="githubOwner" placeholder="owner-or-organization"></label>
+        <button id="loadRepos">Read repositories</button>
+        <div id="repos" class="stack"></div>
+      </div>
+      <div>
+        <p class="eyebrow">LIVE DATA</p><h2>Weather & feeds</h2>
+        <div class="form-grid">
+          <label>Latitude<input id="lat" inputmode="decimal" placeholder="48.8566"></label>
+          <label>Longitude<input id="lon" inputmode="decimal" placeholder="2.3522"></label>
+        </div>
+        <button id="weatherBtn">Get weather</button>
+        <label>RSS / Atom URL<input id="rssUrl" placeholder="https://example.com/feed.xml"></label>
+        <button id="rssBtn" class="secondary">Read feed</button>
+        <pre id="dataOut" class="output">Weather and feed results appear here.</pre>
+      </div>
+    </section>
+
+    <section id="mcp" class="panel">
+      <div class="section-head"><div><p class="eyebrow">MCP</p><h2>Tool servers for coding agents</h2></div><button id="exportMcp" class="secondary">Export MCP config</button></div>
+      <p class="hint">Add HTTP MCP servers for tool discovery here. Stdio servers are stored for export/review only; this hub never executes arbitrary commands from the browser.</p>
+      <div class="form-grid">
+        <label>Name<input id="mcpName" placeholder="home-tools"></label>
+        <label>Transport<select id="mcpTransport"><option value="http">HTTP</option><option value="stdio">stdio (export only)</option></select></label>
+        <label>URL or command<input id="mcpTarget" placeholder="http://127.0.0.1:8000/mcp"></label>
+      </div>
+      <button id="addMcp">Save MCP server</button>
+      <pre id="mcpOut" class="output">Exported config appears here. Review every command and permission before importing.</pre>
+    </section>
+  </main>
+  <dialog id="palette" aria-label="Command palette">
+    <label>Jump to…<input id="paletteInput" placeholder="Type: home, connect, approvals, demo, theme…"></label>
+    <div id="paletteList" class="stack"></div>
+    <p class="hint">Enter runs the first match. Esc closes.</p>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="connectDialog">
+    <form method="dialog" id="connectForm">
+      <button class="close" value="cancel" aria-label="Close">×</button>
+      <p class="eyebrow">CONNECT</p>
+      <h2 id="dialogTitle">Connector</h2>
+      <p id="dialogSetup" class="hint"></p>
+      <ol id="dialogSteps" class="steps small-steps"></ol>
+      <input type="hidden" id="fTemplate">
+      <label>Instance ID<input id="fInstance" required></label>
+      <label>Display name<input id="fName"></label>
+      <label>Base URL<input id="fBase" placeholder="http://127.0.0.1:11434"></label>
+      <label>Default model<input id="fModel" placeholder="optional"></label>
+      <div class="form-grid">
+        <label>Token env var<input id="fTokenEnv" placeholder="HA_TOKEN"></label>
+        <label>API key env var<input id="fKeyEnv" placeholder="LOCAL_API_KEY"></label>
+        <label>Username option<input id="fUsername" placeholder="Nextcloud username"></label>
+        <label>GitHub owner option<input id="fOwner" placeholder="owner"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="fLocal" checked> This is on my local network</label>
+      <p class="warning">Type the environment variable <strong>name</strong>, never the secret value. Example: <code>HA_TOKEN</code>.</p>
+      <div class="row"><button id="saveConnector" value="default">Save connector</button><button class="ghost" value="cancel">Cancel</button></div>
+      <pre id="dialogOut" class="output"></pre>
+    </form>
+  </dialog>
+
+  <footer>AI Home Hub • Local-first • MIT • No telemetry • Verify every external service's price, licence and terms before connecting it.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
