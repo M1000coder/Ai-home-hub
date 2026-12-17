@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1600" height="900" fill="#0d1126"/>
+<text x="72" y="130" font-size="84" font-weight="700" fill="#ffffff">AI Home Hub</text>
+<text x="72" y="185" font-size="36" fill="#bec8eb">121 connectors. One local dashboard. Consent before action.</text>
+<rect x="72" y="240" width="1456" height="560" rx="22" fill="#111422" stroke="#465082" stroke-width="2"/>
+<path d="M72 262 a22 22 0 0 1 22-22 h1412 a22 22 0 0 1 22 22 v30 h-1456 z" fill="#1a1e32"/>
+<circle cx="105" cy="266" r="9" fill="#ff5f56"/><circle cx="139" cy="266" r="9" fill="#ffbd2e"/><circle cx="173" cy="266" r="9" fill="#27c93f"/>
+<text x="215" y="275" font-size="21" fill="#aab4d7" font-family="Consolas,monospace">local-first - no account - no telemetry</text>
+
+<line x1="800" y1="545" x2="330" y2="400" stroke="#505f96" stroke-width="4"/><line x1="800" y1="545" x2="560" y2="390" stroke="#505f96" stroke-width="4"/><line x1="800" y1="545" x2="1040" y2="390" stroke="#505f96" stroke-width="4"/><line x1="800" y1="545" x2="1270" y2="400" stroke="#505f96" stroke-width="4"/><line x1="800" y1="545" x2="1270" y2="680" stroke="#505f96" stroke-width="4"/><line x1="800" y1="545" x2="330" y2="680" stroke="#505f96" stroke-width="4"/><circle cx="330" cy="400" r="76" fill="#1c2240" stroke="#96aaff" stroke-width="4"/><text x="330" y="409" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">AI</text><circle cx="560" cy="390" r="76" fill="#1c2240" stroke="#bea0ff" stroke-width="4"/><text x="560" y="399" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">GitHub</text><circle cx="1040" cy="390" r="86" fill="#1c2240" stroke="#50dcbe" stroke-width="4"/><text x="1040" y="386" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">Home</text><text x="1040" y="422" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">Assistant</text><circle cx="1270" cy="400" r="76" fill="#1c2240" stroke="#ffc850" stroke-width="4"/><text x="1270" y="409" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">MQTT</text><circle cx="1270" cy="680" r="76" fill="#1c2240" stroke="#ff96be" stroke-width="4"/><text x="1270" y="689" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">Media</text><circle cx="330" cy="680" r="76" fill="#1c2240" stroke="#8cdcff" stroke-width="4"/><text x="330" y="689" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">Files</text>
+<rect x="585" y="420" width="430" height="250" rx="24" fill="#181e3a" stroke="#7896ff" stroke-width="3"/>
+<text x="800" y="462" font-size="24" font-weight="700" fill="#aab4d7" text-anchor="middle">DASHBOARD</text>
+<text x="620" y="511" font-size="23" font-weight="700" fill="#fff">AI</text><rect x="705" y="493" width="260" height="22" rx="11" fill="#262c4a"/><rect x="705" y="493" width="208" height="22" rx="11" fill="#96aaff"/><text x="620" y="559" font-size="23" font-weight="700" fill="#fff">Home</text><rect x="705" y="541" width="260" height="22" rx="11" fill="#262c4a"/><rect x="705" y="541" width="156" height="22" rx="11" fill="#50dcbe"/><text x="620" y="607" font-size="23" font-weight="700" fill="#fff">Media</text><rect x="705" y="589" width="260" height="22" rx="11" fill="#262c4a"/><rect x="705" y="589" width="117" height="22" rx="11" fill="#ff96be"/>
+<rect x="675" y="617" width="250" height="56" rx="28" fill="#34c77b"/>
+<text x="800" y="655" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">&#10003; APPROVE</text>
+<g font-size="20" font-weight="700" fill="#141830">
+<rect x="72" y="828" width="98" height="42" rx="21" fill="#8cf0be"/><text x="121" y="856" text-anchor="middle">FREE</text>
+<rect x="185" y="828" width="85" height="42" rx="21" fill="#8cf0be"/><text x="227" y="856" text-anchor="middle">MIT</text>
+<rect x="285" y="828" width="223" height="42" rx="21" fill="#8cf0be"/><text x="396" y="856" text-anchor="middle">121 CONNECTORS</text>
+<rect x="523" y="828" width="185" height="42" rx="21" fill="#8cf0be"/><text x="615" y="856" text-anchor="middle">LOCAL-FIRST</text>
+</g></svg>

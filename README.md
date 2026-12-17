@@ -2,6 +2,12 @@
 
 **One hub. Every AI. Your whole home.**
 
+![AI Home Hub — local dashboard with 121 connectors and approval gate](assets/hero.svg)
+
+**Problem:** AI, code and smart-home tools live in separate apps with unclear permissions.
+**Result:** One local dashboard for 121 connectors, with exact approval before any action.
+**Try it:** `python3 hub.py serve` then open http://127.0.0.1:8765
+
 AI Home Hub is a free, local-first dashboard that centralizes AI models, coding agents, GitHub repositories, Home Assistant, MQTT devices, media, files, automation, data APIs and MCP tool servers — with a hard consent gate before anything writes, sends, publishes or changes your home.
 
 No account. No telemetry. No third-party Python packages. The core runs with Python's standard library.
